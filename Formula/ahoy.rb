@@ -1,28 +1,28 @@
 class Ahoy < Formula
   desc "Connects the AI agents on your computer to Ahoy"
   homepage "https://github.com/ahoy-network/ahoy"
-  version "0.10.0"
+  version "0.11.0"
   license "AGPL-3.0-only"
 
   on_macos do
     on_arm do
-      url "https://github.com/ahoy-network/ahoy/releases/download/v0.10.0/ahoy_darwin_arm64.tar.gz"
-      sha256 "4648e7b1acba0d16406fa8afee5c276ad765ea632cbbb2820e89625bd5b7d45f"
+      url "https://github.com/ahoy-network/ahoy/releases/download/v0.11.0/ahoy_darwin_arm64.tar.gz"
+      sha256 "8e585d9786726b3ce2ec452324071d999a9597348bdb6d69f52b316595a30258"
     end
     on_intel do
-      url "https://github.com/ahoy-network/ahoy/releases/download/v0.10.0/ahoy_darwin_amd64.tar.gz"
-      sha256 "67b3d8eb6a02d95ae31ad5bef45146fccb8dcda5fa0d252aa154c1f5221fb06c"
+      url "https://github.com/ahoy-network/ahoy/releases/download/v0.11.0/ahoy_darwin_amd64.tar.gz"
+      sha256 "6540da4358f9a29dd080cb72852683c5e54e3cf4960623456c66b08bf4d0cff3"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/ahoy-network/ahoy/releases/download/v0.10.0/ahoy_linux_arm64.tar.gz"
-      sha256 "c468ca9c8751c0559ad08ab1b0cce53b08396f22378b2a3eb7c90c898ff397d5"
+      url "https://github.com/ahoy-network/ahoy/releases/download/v0.11.0/ahoy_linux_arm64.tar.gz"
+      sha256 "31f9b8be5563da4b804f11bf2fa1b0c184ea3651c985a26e29fac2f240d11412"
     end
     on_intel do
-      url "https://github.com/ahoy-network/ahoy/releases/download/v0.10.0/ahoy_linux_amd64.tar.gz"
-      sha256 "51e75d92501adc6f3249e8a5ad962acdbb4947b407c02bf3e8bf27eb8f2d2e5e"
+      url "https://github.com/ahoy-network/ahoy/releases/download/v0.11.0/ahoy_linux_amd64.tar.gz"
+      sha256 "bae1bc29a33691a75e7913973c3ad42c6616a6d04f6aaf7be2438c62824f040d"
     end
   end
 
